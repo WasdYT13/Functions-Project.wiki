@@ -1,3 +1,3 @@
-Welcome to the Functions-Project wiki!
-Currently undergoing a complete rewrite
+Welcome to the Functions-Project wiki! This project is currently undergoing a complete rewrite, so don't be surprised if you find nothing here. I guess I'm supposed to include like, links in here...
+
 
